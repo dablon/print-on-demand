@@ -1,0 +1,23 @@
+[project]
+name = "print-on-demand"
+version = "0.1.0"
+description = "Autonomous POD - AI designs, upload to Printful/Redbubble, promote with ads"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.26.0",
+    "beautifulsoup4>=4.12.0",
+    "openai>=1.0.0",
+    "playwright>=1.40.0",
+    "pydantic>=2.5.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0", "pytest-cov>=4.1.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --cov=src --cov-fail-under=70"
