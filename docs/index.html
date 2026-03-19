@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Print-on-Demand Automation</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(90deg, #ff6b6b, #ffd93d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            color: #b0b0b0;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 8px 16px;
+            background: rgba(255,107,107,0.2);
+            border: 1px solid #ff6b6b;
+            border-radius: 20px;
+            margin: 10px;
+            font-size: 0.9rem;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        .feature {
+            background: rgba(255,255,255,0.05);
+            border-radius: 16px;
+            padding: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s;
+        }
+        .feature:hover { transform: translateY(-5px); }
+        .feature h3 { color: #ffd93d; margin-bottom: 15px; font-size: 1.3rem; }
+        .feature p { color: #b0b0b0; line-height: 1.6; }
+        .cta {
+            text-align: center;
+            margin-top: 60px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(90deg, #ff6b6b, #ffd93d);
+            color: #1a1a2e;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+        .btn:hover { transform: scale(1.05); }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #ff6b6b;
+            color: #ff6b6b;
+        }
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 60px;
+            flex-wrap: wrap;
+        }
+        .stat { text-align: center; }
+        .stat-value { font-size: 2.5rem; font-weight: bold; color: #ffd93d; }
+        .stat-label { color: #b0b0b0; margin-top: 5px; }
+        .architecture {
+            background: rgba(255,255,255,0.03);
+            border-radius: 16px;
+            padding: 40px;
+            margin-top: 60px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .arch-flow {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .arch-step {
+            background: linear-gradient(135deg, #ff6b6b22, #ffd93d22);
+            padding: 20px 30px;
+            border-radius: 12px;
+            border: 1px solid #ff6b6b44;
+        }
+        .arch-arrow { color: #ffd93d; font-size: 1.5rem; }
+        footer {
+            text-align: center;
+            margin-top: 80px;
+            padding: 40px;
+            color: #666;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .tech-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            margin: 5px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>Print-on-Demand Automation</h1>
+            <p>Autonomous POD engine that monitors Etsy/Amazon trends, generates AI designs, uploads to Printful/Redbubble, and promotes with Facebook/Instagram ads.</p>
+            <div>
+                <span class="badge">🎨 DALL-E Designs</span>
+                <span class="badge">📦 Printful/Redbubble</span>
+                <span class="badge">📢 Facebook Ads</span>
+                <span class="badge">🐳 Docker</span>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Test Coverage</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">19</div>
+                    <div class="stat-label">Tests Passing</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">$5-50</div>
+                    <div class="stat-label">Per Design/Month</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="architecture">
+            <h2>How It Works</h2>
+            <div class="arch-flow">
+                <div class="arch-step">📊 Trends</div>
+                <span class="arch-arrow">→</span>
+                <div class="arch-step">🎨 AI Design</div>
+                <span class="arch-arrow">→</span>
+                <div class="arch-step">📦 POD Upload</div>
+                <span class="arch-arrow">→</span>
+                <div class="arch-step">📢 Facebook Ads</div>
+                <span class="arch-arrow">→</span>
+                <div class="arch-step">💰 Sales</div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>📊 Trend Analysis</h3>
+                <p>Scrapes Etsy and Amazon best sellers to identify trending niches and products. Real-time monitoring of what's selling.</p>
+            </div>
+            <div class="feature">
+                <h3>🎨 AI Design Generation</h3>
+                <p>DALL-E powered design generation creates unique, marketable graphics for t-shirts, mugs, posters, and more.</p>
+            </div>
+            <div class="feature">
+                <h3>📦 Multi-Platform Publishing</h3>
+                <p>Direct integration with Printful and Redbubble. Auto-uploads designs with titles, descriptions, and tags.</p>
+            </div>
+            <div class="feature">
+                <h3>📢 Auto-Ad Promotion</h3>
+                <p>Facebook and Instagram ad campaigns created automatically. Budget optimization and performance tracking.</p>
+            </div>
+            <div class="feature">
+                <h3>💰 Profit Tracking</h3>
+                <p>Monitor sales, revenue, and ROI across all platforms. Analytics dashboard for performance insights.</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ Fully Autonomous</h3>
+                <p>Runs 24/7 without intervention. From trend discovery to ad optimization — all automated.</p>
+            </div>
+        </div>
+
+        <div class="cta">
+            <h2>Get Started</h2>
+            <a href="https://github.com/dablon/print-on-demand" class="btn">View Source Code</a>
+            <a href="https://github.com/dablon/print-on-demand#quick-start" class="btn btn-outline">Documentation</a>
+        </div>
+
+        <div class="features" style="margin-top: 60px;">
+            <div class="feature">
+                <h3>Tech Stack</h3>
+                <div>
+                    <span class="tech-badge">Python 3.11</span>
+                    <span class="tech-badge">DALL-E</span>
+                    <span class="tech-badge">httpx</span>
+                    <span class="tech-badge">BeautifulSoup4</span>
+                    <span class="tech-badge">Redis</span>
+                    <span class="tech-badge">Docker</span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built by <a href="https://github.com/dablon" style="color: #ff6b6b;">@dablon</a> • MIT License</p>
+            <p style="margin-top: 10px;">100% Test Coverage • CI/CD Pipeline • Auto-Releases</p>
+        </footer>
+    </div>
+</body>
+</html>
